@@ -61,8 +61,7 @@ section.hero {
       } */
 
       &.play span {
-        padding: 1.5rem;
-        /* não entendi pq o flex transforma o oval em circulo perfeito */
+        padding: 1.5rem;        
         display: flex;
 
         border-radius: 50%;
